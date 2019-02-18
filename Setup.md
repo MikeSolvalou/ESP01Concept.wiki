@@ -35,7 +35,7 @@ ESP-01 expects every command to end with CR and LF. Red LED indicates power on. 
 `AT+CWQAP`       Disconnect from network.
 
 
-![ESP-01 usage demo.](https://imgur.com/kRL2tvq)
+![ESP-01 usage demo.](https://i.imgur.com/kRL2tvq.png)
 
 
 ## References
