@@ -30,9 +30,9 @@ ESP-01 expects every command to end with CR and LF. Red LED indicates power on. 
 
 `abcde`              The next 7 bytes the ESP-01 receives from the serial monitor will be sent through the TCP connection, over the WiFi link. If you include terminating CR and LF characters (you don't have to, since this isn't an AT-command), they count as a byte each. If the ESP-01 receives any data through the TCP connection it'll be forwarded to the serial monitor, preceded by `+IPD`, and its length in bytes.
 
-AT+CIPCLOSE       Close TCP connection.
+`AT+CIPCLOSE`       Close TCP connection.
 
-AT+CWQAP       Disconnect from network.
+`AT+CWQAP`       Disconnect from network.
 
 
 ## References
