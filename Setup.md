@@ -26,9 +26,9 @@ ESP-01 expects every command to end with CR and LF. Red LED indicates power on. 
 
 `AT+CIPSTATUS`       (Optional) Check network connection status. '3' means 'connected'.
 
-`AT+CIPSEND=7`       Prepare to send 7 bytes via the WiFi network.
+`AT+CIPSEND=7`       Prepare to send 7 bytes through the TCP connection, over the WiFi link.
 
-`abcde`              The next 7 bytes the ESP-01 receives from the serial monitor will be sent through the TCP connection, via the WiFi link. Terminating CR and LF characters count as a byte each. The ESP-01 will forward any data received through the TCP connection , preceded by `+IDX`.
+`abcde`              The next 7 bytes the ESP-01 receives from the serial monitor will be sent through the TCP connection, over the WiFi link. If you include terminating CR and LF characters (you don't have to, since this isn't an AT-command), they count as a byte each. If the ESP-01 receives any data through the TCP connection it'll be forwarded to the serial monitor, preceded by `+IPD`, and its length in bytes.
 
 AT+CIPCLOSE       Close TCP connection.
 
